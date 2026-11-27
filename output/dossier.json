@@ -1,0 +1,43 @@
+{
+  "title": "Turkey Run",
+  "bounty": "turkey-run-game-01",
+  "description": "A 2D canvas turkey escape game: flap, dive and run from the farmer, dodge ovens, fences, hay bales and flying knives, and gobble corn for points. Three lives; every hit brings the farmer closer.",
+  "controls": {
+    "SPACE / ArrowUp / W": "flap wings (also starts the game)",
+    "ArrowDown / S": "dive down fast",
+    "P": "pause / resume",
+    "R": "restart",
+    "Enter": "start from title / game over",
+    "mouse": "click the canvas to flap"
+  },
+  "how_to_run": "Open game/index.html in a desktop browser, or serve the game/ folder with any static server (for example: npx serve game).",
+  "how_to_build": "node main.ts regenerates output/ from scratch (game files, screenshots, dossier).",
+  "seed": 20261127,
+  "canvas": "1280x720",
+  "screenshots": [
+    {
+      "file": "1-title.jpg",
+      "caption": "Title screen — press SPACE to start",
+      "bytes": 72308
+    },
+    {
+      "file": "2-gameplay.jpg",
+      "caption": "Gameplay — turkey flapping over the farm, corn ahead",
+      "bytes": 53387
+    },
+    {
+      "file": "3-danger.jpg",
+      "caption": "Danger moment — oven ahead and a flying knife incoming",
+      "bytes": 55856
+    },
+    {
+      "file": "4-gameover.jpg",
+      "caption": "Game over screen — caught by the farmer, press R to run again",
+      "bytes": 62079
+    }
+  ],
+  "files": [
+    "game/index.html",
+    "game/game.js"
+  ]
+}
